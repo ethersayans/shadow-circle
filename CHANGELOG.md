@@ -5,3 +5,4 @@
 - 2026-04-10: fix royalty calculation
 - 2026-04-12: optimize tokenURI loop
 - 2026-04-12: add CI workflow
+- 2026-04-12: add initial project scaffold
