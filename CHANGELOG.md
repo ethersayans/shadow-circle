@@ -7,3 +7,4 @@
 - 2026-04-12: add CI workflow
 - 2026-04-12: add initial project scaffold
 - 2026-04-13: tweak gas limits in config
+- 2026-04-16: document deployment steps
