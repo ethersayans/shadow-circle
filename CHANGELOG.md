@@ -9,3 +9,4 @@
 - 2026-04-13: tweak gas limits in config
 - 2026-04-16: document deployment steps
 - 2026-04-16: add batch mint support
+- 2026-04-19: add events for tracking
