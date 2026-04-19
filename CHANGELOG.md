@@ -10,3 +10,4 @@
 - 2026-04-16: document deployment steps
 - 2026-04-16: add batch mint support
 - 2026-04-19: add events for tracking
+- 2026-04-19: add batch mint support
